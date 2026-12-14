@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura Sport - Indumentaria Deportiva</title>
+    <!-- Favicon / Ícono representativo del sitio (Requisito e) -->
+    <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/3233/3233514.png" type="image/png">
+    <!-- Vinculación con estilos.css (Requisito f) -->
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura Sport - Indumentaria Deportiva</title>
+    <!-- Favicon / Ícono representativo del sitio -->
+    <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/3233/3233514.png" type="image/png">
+    
+    ¿
+    <style>
+        /* 1. PALETA DE COLORES Y RESETEO */
+        :root {
+            --azul-marino: #0a2540;      
+            --azul-deportivo: #0066ff;   
+            --azul-hover: #004ec4;       
+            --azul-suave: #e6f0ff;       
+            --blanco: #ffffff;          
+            --fondo-pagina: #f4f8fc;     
+            --texto-gris: #475569;       
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: var(--fondo-pagina);
+            color: var(--azul-marino);
+            line-height: 1.6;
+        }
+
+        /* 2. ENCABEZADO Y NAVEGACIÓN */
+        .header {
+            background-color: var(--azul-marino);
+            color: var(--blanco);
+            padding: 18px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 4px 12px rgba(10, 37, 64, 0.15);
+        }
+
+        .logo h1 {
+            font-size: 1.8rem;
+            font-weight: 800;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--blanco);
+        }
+
+        .nav ul {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .nav a {
+            color: var(--blanco);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1rem;
+            padding: 8px 14px;
+            border-radius: 6px;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        .nav a:hover {
+            background-color: var(--azul-deportivo);
+            color: var(--blanco);
+        }
+
+        /* 3. SECCIÓN PRINCIPAL (HERO) */
+        .hero {
+            background: linear-gradient(135deg, var(--azul-marino) 0%, var(--azul-deportivo) 100%);
+            color: var(--blanco);
+            text-align: center;
+            padding: 90px 20px;
+        }
+
+        .hero-texto {
+            max-width: 750px;
+            margin: 0 auto;
+        }
+
+        .hero-texto h2 {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+
+        .hero-texto p {
+            font-size: 1.15rem;
+            margin-bottom: 30px;
+            color: var(--azul-suave);
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--blanco);
+            color: var(--azul-deportivo);
+            padding: 14px 32px;
+            font-size: 1rem;
+            font-weight: 700;
+            text-decoration: none;
+            border-radius: 50px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+            transition: transform 0.2s, background-color 0.3s, color 0.3s;
+        }
+
+        .btn:hover {
+            background-color: var(--azul-suave);
+            color: var(--azul-marino);
+            transform: translateY(-3px);
+        }
+
+        
+        .seccion {
+            max-width: 1150px;
+            margin: 50px auto;
+            padding: 0 20px;
+        }
+
+        .seccion h2 {
+            text-align: center;
+            font-size: 2rem;
+            color: var(--azul-marino);
+            margin-bottom: 35px;
+            position: relative;
+        }
+
+        .seccion h2::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 4px;
+            background-color: var(--azul-deportivo);
+            margin: 10px auto 0;
+            border-radius: 2px;
+        }
+
+        .grid-productos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+            gap: 28px;
+        }
+
+        .tarjeta-producto {
+            background-color: var(--blanco);
+            border-radius: 14px;
+            overflow: hidden;
+            border: 1px solid var(--azul-suave);
+            box-shadow: 0 6px 18px rgba(10, 37, 64, 0.06);
+            transition: transform 0.3s, box-shadow 0.3s;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .tarjeta-producto:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 12px 24px rgba(0, 102, 255, 0.15);
+        }
+
+        .tarjeta-producto img {
+            width: 100%;
+            height: 260px;
+            object-fit: cover;
+            background-color: var(--azul-suave);
+        }
+
+        .tarjeta-producto .info {
+            padding: 22px;
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+        }
+
+        .tarjeta-producto h3 {
+            font-size: 1.25rem;
+            color: var(--azul-marino);
+            margin-bottom: 8px;
+        }
+
+        .tarjeta-producto p {
+            font-size: 0.95rem;
+            color: var(--texto-gris);
+            margin-bottom: 18px;
+            flex-grow: 1;
+        }
+
+        .precio {
+            display: inline-block;
+            font-size: 1.35rem;
+            font-weight: 800;
+            color: var(--azul-deportivo);
+            background-color: var(--azul-suave);
+            padding: 6px 14px;
+            border-radius: 8px;
+            align-self: flex-start;
+        }
+
+        
+        #contacto {
+            background-color: var(--blanco);
+            padding: 45px 25px;
+            border-radius: 14px;
+            border: 1px solid var(--azul-suave);
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(10, 37, 64, 0.05);
+        }
+
+        .contacto-info {
+            font-size: 1.1rem;
+            color: var(--texto-gris);
+        }
+
+        .contacto-info strong {
+            color: var(--azul-deportivo);
+        }
+
+        .footer {
+            background-color: var(--azul-marino);
+            color: var(--blanco);
+            text-align: center;
+            padding: 22px;
+            margin-top: 60px;
+            font-size: 0.95rem;
+            letter-spacing: 0.5px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Encabezado y Navegación -->
+    <header class="header">
+        <div class="logo">
+            <h1>Aura Sport</h1>
+        </div>
+        <nav class="nav">
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#catalogo">Catálogo</a></li>
+                <li><a href="#media">Destacados</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Sección Inicio / Hero -->
+    <section id="inicio" class="hero">
+        <div class="hero-texto">
+            <h2>Rendimiento y Estilo en Cada Movimiento</h2>
+            <p>Descubre indumentaria técnica diseñada para llevar tu entrenamiento al siguiente nivel.</p>
+            <a href="#catalogo" class="btn">Ver Colección</a>
+        </div>
+    </section>
+
+    <!-- Sección Catálogo / Productos con Imágenes -->
+    <section id="catalogo" class="seccion">
+        <h2>Nuestros Productos</h2>
+        <div class="grid-productos">
+            <article class="tarjeta-producto">
+                <img src="foto1.jpeg" alt="remera-nike-negra">
+                <div class="info">
+                    <h3>Remera Dry-Fit Pro</h3>
+                    <p>Tejido transpirable de secado rápido para alto impacto.</p>
+                    <span class="precio">$24.990</span>
+                </div>
+            </article>
+
+            <article class="tarjeta-producto">
+                <img src="foto2.jpeg" alt="calza_negra">
+                <div class="info">
+                    <h3>Calza Compresión Flex</h3>
+                    <p>Sujeción muscular óptima y costuras planas anti-roce.</p>
+                    <span class="precio">$32.500</span>
+                </div>
+            </article>
+
+            <article class="tarjeta-producto">
+                <img src="foto3.jpeg" alt="Zapatillas-blancas">
+                <div class="info">
+                    <h3>Zapatillas Runner Max</h3>
+                    <p>Amortiguación reactiva diseñada para asfalto y pista.</p>
+                    <span class="precio">$89.000</span>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- Sección Contacto / Ubicación -->
+    <section id="contacto" class="seccion">
+        <h2>Contacto</h2>
+        <p class="contacto-info">¿Tienes dudas sobre talles o envíos? Escríbenos a <strong>fabriciov09.11@gmail.com</strong></p>
+    </section>
+
+    <!-- Footer con el texto exacto pedido -->
+    <footer class="footer">
+        <p>recuperatorio de fabri</p>
+    </footer>
+
+</body>
+</html>
